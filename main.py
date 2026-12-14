@@ -5,6 +5,8 @@ from pathlib import Path
 
 # The joke: the alarm reframes oversleeping as generous life coaching --
 # it did not fail to ring, it was kindly letting you start becoming better.
+# Snoozing becomes a gift the clock gave on purpose, not a failure,
+# and the smug kindness of that excuse is what makes the line land.
 ENTRY = "I didn't ignore you; I was giving you a five-minute head start to become a better version of yourself."
 
 
